@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Forbidden
+  - Cabin
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Collider
+  - Water
+  - UI
+  - Ground
+  - Minimap
+  - Scenary
+  - Character
+  - NPC
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Minimimap
+    uniqueID: 154798019
+    locked: 0
+  - name: Collider
+    uniqueID: 2033491615
+    locked: 0
+  - name: Ground
+    uniqueID: 2052062017
+    locked: 0
+  - name: Scenary
+    uniqueID: 3940597547
+    locked: 0
+  - name: Character
+    uniqueID: 2521781447
+    locked: 0
+  m_RenderingLayers:
+  - Default
